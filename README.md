@@ -22,7 +22,7 @@
 Actinom saves a web page, or a whole website, as a ZIP you can open offline. It collects the HTML, CSS, JavaScript, images and fonts, and rewrites every link so the copy works without the internet. Use it for your own sites, backups and offline reference.
 
 <div align="center">
-  <img src="assets/demo.gif" alt="Actinom demo" width="720" />
+  <img src="assets/actinom-demo.gif" alt="Actinom demo" width="720" />
 </div>
 
 ## Features
