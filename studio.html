@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Actinom</title>
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<header class="top">
+  <img src="icons/logo.png" alt="">
+  <b>Actinom</b>
+  <span class="state" id="state"><i></i><em id="stateText">Starting</em></span>
+</header>
+<main>
+  <h1 id="title">Preparing…</h1>
+  <p class="sub" id="sub">Getting things ready</p>
+  <div class="meter"><i id="fill"></i></div>
+  <div class="stats">
+    <div><b id="sPages">0</b><span>pages</span></div>
+    <div><b id="sFiles">0</b><span>files</span></div>
+    <div><b id="sSize">0 KB</b><span>size</span></div>
+    <div><b id="sTime">0:00</b><span>time</span></div>
+  </div>
+  <div class="actions">
+    <button class="btn btn-primary" id="dl" disabled><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg><span id="dlText">Download ZIP</span></button>
+    <button class="btn btn-line" id="stop" hidden>Stop</button>
+  </div>
+  <div class="banner" id="banner" hidden></div>
+  <section>
+    <h2>Pages</h2>
+    <ul id="pageList" class="rows"></ul>
+    <div class="empty" id="empty">Pages appear here as they are saved.</div>
+  </section>
+  <details id="issuesBox" hidden><summary id="issuesSum"></summary><ul id="issues" class="rows small"></ul></details>
+  <details><summary>Activity log</summary><pre id="log" class="mono"></pre></details>
+  <p class="tip" id="tip" hidden>To view the copy: unzip it and open <b>index.html</b>. If a JavaScript-heavy site looks blank, serve the folder locally instead (for example <span class="mono">python -m http.server</span>).</p>
+</main>
+<script type="module" src="studio.js"></script>
+</body>
+</html>
